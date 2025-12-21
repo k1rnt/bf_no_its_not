@@ -1,0 +1,8 @@
+services:
+  challenge:
+    build: .
+    ports:
+      - "31337:31337"
+    environment:
+      - FLAG=RWPL{7h15_15_n07_br41n_fuck}
+    restart: unless-stopped
